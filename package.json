@@ -1,0 +1,16 @@
+{
+  "name": "yongyou-nc-hr-mcp",
+  "version": "1.0.0",
+  "description": "MCP connector for Yongyou NC HR module",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["yongyou", "nc", "hr", "mcp"],
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.22.0"
+  }
+}
